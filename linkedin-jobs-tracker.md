@@ -117,6 +117,27 @@ Update **Status** when you apply: `not applied` · `applied YYYY-MM-DD` · `wait
 
 ---
 
+## From LinkedIn posts (hiring posts in the feed, not the Jobs tab) — 20 Dec 2026
+
+Searched **LinkedIn post search**, past week, newest first, 24 queries (e.g. "hiring react developer dhaka", "hiring full stack developer bangladesh", "hiring nestjs developer", "job circular software engineer dhaka"). **81 posts** collected. Most were Indian roles, "open to work" posts or non-IT; these are the Bangladesh hiring posts that fit your CV. Several are **not listed in the Jobs tab**.
+
+| Rank | Score | Role | Company | Location | Exp / pay | How to apply | Status |
+|------|------:|------|---------|----------|-----------|--------------|--------|
+| P1 | **88** | Software Engineer L2 (Mid-Level TypeScript) | RajTech BD Limited | Kuril, Dhaka · **hybrid** | **2–3 yrs** · TS + **NestJS / Express** + React · AI agent workflows · **35–50k** + project bonus | Portal https://lnkd.in/ggM2eKns · upload CV as a **public Google Drive link** (email applications are not reviewed) · post by RajTechBD (~6 days ago) | not applied |
+| P2 | **84** | Business Technology Associate | Ruvati (post by Sheikh Hasan, Director) | **Gazipur Chowrasta** (close to Ashulia) | 2+ yrs preferred · TS/JS or Python, React/Next, Postgres, **Claude Code / AI coding agents**, Power BI, Odoo · negotiable | Email **hasan@ruvati.com** with the job title in the subject · [post](https://www.linkedin.com/feed/update/urn:li:activity:7539453734825766913/) · also on Jobs tab via Bdjobs [4502816605](https://www.linkedin.com/jobs/view/4502816605/) (Easy Apply) | not applied |
+| P3 | **82** | SaaS Developer | Próxima (virtual office SaaS) | Bangladesh only · likely remote | TS + React/Next + Node (+ Django), multi-tenant, **RBAC**, Postgres, real-time · competitive pay | Email **dawoodibngalib@gmail.com**, subject `SaaS Developer`, CV + short note · [post](https://lnkd.in/p/gXxu_hmD) | not applied |
+| P4 | **80** | React Native Developer | Banbox.com | Mirpur 12, Dhaka · on-site | **2+ yrs RN** · **60–80k** · Fri–Sat off · 2 bonuses | Email **contact@banbox.com**, subject `React Native Developer Application – Adnan Bin Hossen` · [post](https://www.linkedin.com/feed/update/urn:li:activity:7538547415898042369/) | not applied |
+| P5 | **78** | Full Stack Developer | THOTIC Ltd | **Khulna** · strictly on-site | **2–3 yrs** · React + **NestJS** or Laravel · AI agents + reviewing AI code · 30–50k | Email **hr@thotic.dev**, subject `Application for Full Stack Developer`, CV + GitHub · [post](https://www.linkedin.com/feed/update/urn:li:activity:7538510398451355648/) | only if Khulna is OK |
+| P6 | **72** | Senior Full-Stack Developer (NestJS) | Zikonel | Uttara, Dhaka | 3+ yrs · NestJS / TS / React / Next / **Postgres + Prisma** / Redis · ERP/fintech · **deadline 24 Dec**, interview 25 Dec | Email **careers@zikonel.com**, subject `Application – Senior Full-Stack Developer (NestJS)` · [post](https://www.linkedin.com/feed/update/urn:li:activity:7539991139098226688/) | stretch, apply fast |
+| P7 | **70** | SDE I / SDE II (referral) | IQVIA Dhaka (post by Md Mehedi Hasan, SDE-3, 2nd connection) | Dhaka · hybrid | **0–3 yrs** · .NET / Angular / **React** / Python | Message him your CV for a referral (graduation done, release letters needed) · [post](https://www.linkedin.com/feed/update/urn:li:activity:7539272091431317504/) | not applied |
+| P8 | **62** | Odoo Developer (Laravel, React, Next.js) | JK Lifestyle Limited | Aftabnagar, Dhaka · on-site | 1–5 yrs · Odoo/Python/PHP + React/Next · deadline **5 Jan 2027** | Email **info@jklifestyleltd.com** or BDJobs · [post](https://lnkd.in/p/gNbuvHW2) | maybe |
+| P9 | **60** | Senior Full Stack (Fintech & Payment Gateway) | SR Aurora Tech | Dhaka | 3+ yrs · Node/Nest or Laravel + React/Next · payment gateways (SSLCOMMERZ, bKash) | Google Form https://lnkd.in/gbnuzu8J | stretch |
+| P10 | **58** | Senior Software Engineer (Full stack), remote BD | Field Nation (via RemoteYeah) | Remote · Bangladesh | Senior · React/Nest/Node/TS + Kafka/K8s · **$77–101K/yr** | https://lnkd.in/eJBXmFEv · [post](https://www.linkedin.com/feed/update/urn:li:activity:7539782546167943168/) | stretch |
+
+**Skipped from posts:** Abedin Tech Senior Node (5+ yrs strict, US night hours) [post](https://www.linkedin.com/feed/update/urn:li:activity:7540153178672230400/) · Exabyting (4+ yrs, referral in comments) · DataFort (Python/Django senior) · TechBeez (.NET) · ZeroSoft 26 junior (deadline 18 Dec passed, 18–25k) · brainBooster / SR Aurora / Tech Venture Lab / Sheba.xyz internships.
+
+---
+
 ## Lower priority / skip (20 Dec scan)
 
 | Role | Why skipped |
@@ -150,13 +171,14 @@ Note: the new LinkedIn search is semantic, so keywords overlap heavily (e.g. "Ne
 
 | Date | Action |
 |
-| 2026-12-20 | Re-scout (new LinkedIn search UI). 12 BD keywords + 5 remote queries, past 30 days → 72 unique cards, 21 JDs opened. 10 of 12 Sep picks **closed/removed**; only Yupsis still open. New shortlist: ERA-InfoTech, Green Pants Studio, Remotefolio, SME Careers, Crossing Hurdles, Optimizely (repost) |
+| 2026-12-20 | Re-scout (new LinkedIn search UI) + **post search** (81 posts, 10 BD hiring posts shortlisted: RajTech BD, Ruvati, Próxima, Banbox, THOTIC, Zikonel, IQVIA referral…). 12 BD keywords + 5 remote queries, past 30 days → 72 unique cards, 21 JDs opened. 10 of 12 Sep picks **closed/removed**; only Yupsis still open. New shortlist: ERA-InfoTech, Green Pants Studio, Remotefolio, SME Careers, Crossing Hurdles, Optimizely (repost) |
 
 
 ---
 
 ## This week
 
+0. **From posts, first:** RajTech BD (portal, Drive link CV) · Ruvati (hasan@ruvati.com, Gazipur, near you) · Próxima · Banbox RN · **Zikonel before 24 Dec**.
 1. **ERA-InfoTech** — fill the Google Form + LinkedIn Apply before **30 Dec**.  
 2. **Green Pants Studio RN II** — remote USD role; send RN projects (HOMATE, IMSCON).  
 3. Clean up GitHub (pin Jellycube / HOMATE / IMSCON with READMEs), then Easy Apply to **Remotefolio**.  
