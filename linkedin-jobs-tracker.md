@@ -28,6 +28,35 @@ Update **Status** when you apply: `not applied` · `applied YYYY-MM-DD` · `wait
 
 ---
 
+## Scout 27 Dec 2026 (past week)
+
+Scanned: Jobs tab (16 keywords, Bangladesh, past 7 days: 37 cards, 8 JDs read) + post search (20 queries, past week: about 100 posts). Holiday week, so the Jobs tab is thin; posts gave more.
+
+### Apply by email
+
+| # | Score | Role / company | Fit notes | Send to | Deadline | Link | Status |
+|---|---:|---|---|---|---|---|---|
+| E1 | 80 | Software Engineer – Full Stack, **Accord Technologies**, Banani (4 vacancies, 30–50k) | Node/TS/React/Next + Docker/CI + AI-assisted dev (Claude/Cursor); 2+ yrs, freshers OK | `career@accordhrm.com`, subject **Adnan Bin Hossen \| Full Stack Software Engineer \| December 2026 - January 2027**; CV + GitHub/portfolio | 14 Jan 2027 | https://lnkd.in/p/g_76fb9U | not applied |
+| E2 | 62 | Full-Stack Software Developer, **Naturub Accessories BD** (2 vacancies, 2–4 yrs) | React/Next front end, but back end is ASP.NET Core + SQL Server | `talentacquisition@naturubbd.com`, subject **Full-Stack Software Developer** | — | https://lnkd.in/p/gWZT-Qfb | not applied |
+| E3 | 58 | Full Stack (Nuxt.js + NestJS), **Kreatech** (BD-based, remote) | NestJS/TS match; Nuxt (Vue) is new; asks 4 yrs | `info@kreatech.ca` with CV/portfolio | — | Post in the *TechJobs Bangladesh* LinkedIn group (link not exposed) | not applied |
+| E4 | 50 | Web and Software Developer, **Sterling Carter Technology** (Jamaica, listed remote, temporary) | Generic web dev; overseas company, verify before sending | `jobs@sctdjm.com` | 31 Dec | https://www.linkedin.com/jobs/view/4506336523/ | not applied |
+
+### Other ways to apply
+
+| # | Score | Role / company | Fit notes | How | Deadline | Link | Status |
+|---|---:|---|---|---|---|---|---|
+| O0 | 74 | Programmer – IT (Asst. Manager), **Montrims Ltd**, Gazipur (via Bdjobs) | Node/Prisma/Postgres/Mongo/Mongoose/Docker/CI — near-exact stack, close to Ashulia; asks 3–5 yrs | LinkedIn Easy Apply | — | https://www.linkedin.com/jobs/view/4504734137/ | not applied |
+| O1 | 72 | Software Engineer / Jr SE, **US-Bangla Group** (Triplover / Firsttrip OTA), Dhaka, 4–5 vacancies | 2025/2026 grads only (you: DIU 2025 ✔); needs SSC/HSC GPA ≥ 4.00 and CGPA ≥ 3.00; React/Next/Node | Form: https://lnkd.in/gN8cSmq4 | 6 Jan 2027 | https://lnkd.in/p/gBt_t2cB | not applied |
+| O2 | 70 | Full Stack Developer, **Borno Code**, Panthapath | React/Next/TS + Python/Django back end | Careers page: https://lnkd.in/gRP7ZFYD (CV PDF + GitHub/live links) | **29 Dec** | https://lnkd.in/p/gfrhpS6t | not applied |
+| O3 | 68 | Mid-Level Full Stack, **SMC Labs (BD)**, Dhaka (on-site/remote/hybrid) | Node + **NestJS** + Laravel; 3–5 yrs | Posted by A K M Golam Murshed (Codemen Solutions); apply details are in his post | 3 Jan 2027 | Search LinkedIn posts for "SMC Labs Mid-Level Full Stack" | not applied |
+| O4 | 64 | Full-Stack Web Dev (project-based, remote), **NextCore BD** | Python/Django + React/Next; pay per project | Send a LinkedIn DM to Md Jubayer Islam with portfolio, GitHub and price per project | — | https://lnkd.in/p/ga6cJybB | not applied |
+| O5 | 60 | Senior SE (Full stack), **Field Nation**, Uttara | React/RN/Node/Nest + PHP; asks 4+ yrs (you already applied to their SE Fullstack role) | Easy Apply | — | https://www.linkedin.com/jobs/view/4506156547/ | not applied |
+| — | — | **SR Aurora Tech** AI/Full Stack (already P9 above; reposted) | — | Form https://lnkd.in/gbnuzu8J | — | https://lnkd.in/p/gduxKaaD | — |
+
+**Skipped (27 Dec):** MetLife SE (5–7 yrs, Java/.NET), Weguide SE (3–5 yrs, vague), Envobyte Applied AI (PyTorch/GPU), Exabyting (4+ yrs, Java+React), Korean Demands (Odoo), ACI IoT, Zedax intern (5k), Nexora (marketing role), Canonical/RemoteJobsOne/Turing contractor pools, India-based posts.
+
+---
+
 ## Status of 26 Sep picks (checked 20 Dec)
 
 | Job | Now |
@@ -171,6 +200,7 @@ Note: the new LinkedIn search is semantic, so keywords overlap heavily (e.g. "Ne
 
 | Date | Action |
 |
+| 2026-12-27 | Past-week scout: Jobs tab 37 cards + ~100 posts. New: Accord Technologies, US-Bangla Group, Borno Code, Montrims, SMC Labs, Naturub, NextCore BD, Kreatech |
 | 2026-12-20 | Re-scout (new LinkedIn search UI) + **post search** (81 posts, 10 BD hiring posts shortlisted: RajTech BD, Ruvati, Próxima, Banbox, THOTIC, Zikonel, IQVIA referral…). 12 BD keywords + 5 remote queries, past 30 days → 72 unique cards, 21 JDs opened. 10 of 12 Sep picks **closed/removed**; only Yupsis still open. New shortlist: ERA-InfoTech, Green Pants Studio, Remotefolio, SME Careers, Crossing Hurdles, Optimizely (repost) |
 
 
