@@ -27,6 +27,32 @@
 
 ---
 
+## Scout 22 Dec 2026 (newest posts, Playwriter → Brave)
+
+**Groups scanned (chronological feed, ~2 weeks):** CSE/EEE/IT Jobs in Bangladesh (`161616437580654`, 35 posts) · Website & App Developer (Bangladesh) (30, mostly app-building requests, no jobs) · Dev For Hire · CSE/EEE JOBS in Bangladesh (`eee.cse`) · Open To Hire (`opentohire`) · `cse.eee.it` · DIU Developers Community · Web Developer Bangladesh (`WebDBD`) · WEB DESIGNER AND DEVELOPER GROUP BANGLADESH. ~300 posts seen in total. Facebook-wide post search tried too: it returned mostly course ads, so it's not used.
+
+The August picks above are ~4 months old; treat them as **probably closed**.
+
+### Apply by email
+
+| Rank | Score | Role | Company | Location | Exp / pay | Send to | Post | Status |
+|------|------:|------|---------|----------|-----------|---------|------|--------|
+| F1 | **74** | Executive / Sr. Executive – IT (AI) | East Coast Group | Dhaka | **2–4 yrs** full-stack + AI/GenAI, API, DB, Linux/VM deployment | `career@ecg.com.bd` · subject `Executive/Sr.Executive - IT` · resume as PDF | [post](https://www.facebook.com/groups/161616437580654/posts/2493228091086132/) | not applied |
+| F2 | **72** | Senior Full Stack Software Engineer | SohoPay (Inovetix) | Dhaka (remote asked in comments, not answered) | TS / Node / React / Next / **Postgres / Redis** / AWS / Docker · 4–5 yrs industry **or** 2+ yrs competitive programming | `amit@inovetix.com` (or DM Amit Biswas) | [post](https://www.facebook.com/groups/161616437580654/posts/2491913067884301/) · [also in Dev For Hire](https://www.facebook.com/groups/devforhire/posts/2748847385562316/) | stretch |
+| F3 | **58** | MERN Stack Instructor (full or part-time) | Technoverse | Banasree, Dhaka | Teaching MERN · negotiable | `Info@technoverse.it` · subject `[Mern Stack Instructor] – Adnan Bin Hossen` · WhatsApp +8801747773864 | [post](https://www.facebook.com/groups/161616437580654/posts/2486840335058241/) | side option |
+| F4 | **55** | AI Software Engineer | UpSkill Bangladesh | Baridhara · on-site, 6 days | Python/FastAPI/LLMs + React/Next/Postgres/Supabase · **BDT 21.5–26.9k** (low) · deadline **26 Dec** | `hasan.nahid@upskillconsultancy.com` · CV + portfolio | [post](https://www.facebook.com/groups/161616437580654/posts/2494257794316495/) | low pay |
+
+### Apply another way
+
+| Score | Role | Company | Details | How | Post |
+|------:|------|---------|---------|-----|------|
+| 62 | Full-Stack Developer (AI-assisted), remote, per project | TOTO Development | React/Next/Node/TS, Postgres/MySQL · 5–10+ finished projects with live links · no fixed salary | WhatsApp **01623363623** with portfolio + GitHub | Posted in Open To Hire and Web Developer Bangladesh groups. Facebook didn't expose the post link |
+| 56 | Software Engineer (Mid), Laravel + React/Vue | VISER X | Uttara · up to 40k · 2+ yrs PHP/Laravel · deadline **31 Dec** | Apply details are in the post | [post](https://www.facebook.com/groups/161616437580654/posts/2486994745042800/) |
+
+**Skipped:** Senior Frontend Angular 4–7 yrs (Uttara) · Aurel Java/Angular (Chattogram) · ATI Oracle developers · Trust Innovation Jr PHP/Laravel + intern (DIU group) · Nitsol trainee · ASR Tech interns (deadline passed) · Dynamics CRM (4+ yrs C#) · PHP remote project · security, IT support, sales and marketing posts.
+
+---
+
 ## Recommended apply order (verified 2026-08-30)
 
 | Rank | Score | Role | Company / poster | Location | Exp | Comp | Post + apply | Status |
