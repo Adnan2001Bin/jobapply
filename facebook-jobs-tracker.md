@@ -27,6 +27,23 @@
 
 ---
 
+## Scout 27 Dec 2026
+
+Groups scanned (chronological feed, about 35 recent posts each): 161616437580654, devforhire, eee.cse, opentohire, cse.eee.it, DevelopmentDIU, WebDBD, webdeveloperbd. About 280 posts, 74 job-related.
+
+### Apply by email
+
+| # | Score | Role / company | Fit notes | Send to | Link | Status |
+|---|---:|---|---|---|---|---|
+| F5 | 76 | Full Stack Software Engineer (Level 3), Canadian-Bangladeshi tech company via **RNS Careers**, Mohakhali DOHS, 4 openings, 80–100k | Option 2 stack is Node/**NestJS**/React/Next/Postgres/Docker, an exact match; also LLM/RAG features. Asks 3+ yrs | `jobsrns@rnscareers.com`, subject **Application for Full Stack Software Engineer (Level 3)** | Posted by Nishan Hossain in eee.cse (Facebook didn't expose the link) | not applied |
+| F6 | 62 | Full-Stack Engineer (mid-senior), unnamed international AI product company via **RNS Careers**, hybrid Dhaka, 80–120k, 3-month contract | Python/FastAPI + Vue 3/TS + AWS; wants engineers who work with AI coding agents (you do) | `arafatrnscareer@gmail.com` | https://www.facebook.com/groups/161616437580654/posts/2499119930496948/ | not applied |
+
+Still open from 22 Dec: East Coast Group (`career@ecg.com.bd`, reposted in devforhire: https://www.facebook.com/groups/devforhire/posts/2750303852083336/) and SohoPay (`amit@inovetix.com`). Banbox RN (60–80k, Mirpur 12) was reposted in opentohire.
+
+**Skipped (27 Dec):** CoreCraft Solutions (deadline 17 Dec passed), Aurel Technologies (Java/Angular, Chattogram), Nitsol (C#/.NET), Trust Innovation (PHP), RNS Angular/.NET roles (4–7+ yrs), W3engineers / Kobkiat (5+ yrs), Programming Hero Sr FS (old post), GaragePotti (unpaid intern), AppsCode (Go/C++), Venturas (Golang), QA/sales/marketing/intern posts.
+
+---
+
 ## Scout 22 Dec 2026 (newest posts, Playwriter → Brave)
 
 **Groups scanned (chronological feed, ~2 weeks):** CSE/EEE/IT Jobs in Bangladesh (`161616437580654`, 35 posts) · Website & App Developer (Bangladesh) (30, mostly app-building requests, no jobs) · Dev For Hire · CSE/EEE JOBS in Bangladesh (`eee.cse`) · Open To Hire (`opentohire`) · `cse.eee.it` · DIU Developers Community · Web Developer Bangladesh (`WebDBD`) · WEB DESIGNER AND DEVELOPER GROUP BANGLADESH. ~300 posts seen in total. Facebook-wide post search tried too: it returned mostly course ads, so it's not used.
