@@ -28,6 +28,29 @@ Update **Status** when you apply: `not applied` · `applied YYYY-MM-DD` · `wait
 
 ---
 
+## Scout 30 Dec 2026 (Jobs tab: past 3 days; posts: past week, new since 27 Dec)
+
+Scanned: Jobs tab (10 keywords, Bangladesh, past 3 days: 7 cards, 4 JDs read, none fit: WordPress/PHP, ASP.NET/Angular, ERP/CAD, AI-training pool) + post search (10 queries: 42 new posts, 22 relevant).
+
+### Apply by email
+
+| # | Score | Role / company | Fit notes | Send to | Deadline | Link | Status |
+|---|---:|---|---|---|---|---|---|
+| E5 | 58 | Remote team (11 roles: UI/UX & Frontend Dev, Sr SE Backend & API, etc.), **UCAR Innovation**, national e-rickshaw system (NERMS) | Fully remote, anywhere in BD; stack not stated; small/unknown company, so check it first | `ceo.ucar@gmail.com`; put the position in the subject | — | https://lnkd.in/p/ghUpdfiJ | not applied |
+
+### Other ways to apply
+
+| # | Score | Role / company | Fit notes | How | Deadline | Link | Status |
+|---|---:|---|---|---|---|---|---|
+| O6 | 76 | Vibe Coder (MERN Stack), **ZOOM IT**, Bosila, Mohammadpur (40–60k, Sun–Thu 9–6) | Next/Node/**NestJS/Prisma/Postgres** + AI-assisted dev (Claude Code/Cursor) and reviewing AI code: near-exact match; multi-tenant SaaS; asks 3+ yrs (you ≈ 2) | Job page: https://lnkd.in/ghhrcWSJ | — | https://lnkd.in/p/gvj9aSZ4 | not applied |
+| O7 | 70 | Full Stack Developer (also AI Developer), **leading pharma company in BD** (IT team; posted by an Incepta engineer) | 1 yr preferred, freshers OK, CSE degree; ~28k on probation but strong benefits (2+1 bonuses, PF, profit share, transport, meals) | Google Form: https://lnkd.in/g_KBX2tU | **3 Jan 2027** | https://lnkd.in/p/gmVTCWGq | not applied |
+| O8 | 55 | Software / Senior SE (Backend), **Pathao**, Dhaka | Backend role at a top product company; the stack is likely Go/Kotlin, so it's a stretch | Apply: https://lnkd.in/dzE_CG4V | 5 Jan 2027 | Posted by "Daily Job updates – The CV Guy" (post link not exposed) | not applied |
+| — | — | **SR Aurora Tech** AI/Full Stack (reposted again, now with a **new form**) | — | Form https://lnkd.in/g38nY-EK | — | https://lnkd.in/p/gPkEKgv5 | — |
+
+**Expired:** Borno Code (29 Dec). **Skipped (30 Dec):** Akij Group (ASP.NET/C#), Exabyting (4+ yrs), AIO Tech (Python/Odoo, email office@allinonetechsolutions.com.au if interested), Turing / SWE-Bench / SME Careers contractor pools, Zedax intern (5k), Red Sparrow (WordPress), Pragati Insurance (.NET/Angular), Unitechnique (ERP/CAD, 5 yrs).
+
+---
+
 ## Scout 27 Dec 2026 (past week)
 
 Scanned: Jobs tab (16 keywords, Bangladesh, past 7 days: 37 cards, 8 JDs read) + post search (20 queries, past week: about 100 posts). Holiday week, so the Jobs tab is thin; posts gave more.
@@ -200,6 +223,7 @@ Note: the new LinkedIn search is semantic, so keywords overlap heavily (e.g. "Ne
 
 | Date | Action |
 |
+| 2026-12-30 | Scout: Jobs tab past 3 days (7 cards, none fit) + 42 new posts. New: ZOOM IT (MERN/NestJS, 40–60k), pharma Full Stack (form, 3 Jan), UCAR Innovation (remote, email), Pathao backend (5 Jan). Borno Code expired. SR Aurora has a new form link |
 | 2026-12-27 | Past-week scout: Jobs tab 37 cards + ~100 posts. New: Accord Technologies, US-Bangla Group, Borno Code, Montrims, SMC Labs, Naturub, NextCore BD, Kreatech |
 | 2026-12-20 | Re-scout (new LinkedIn search UI) + **post search** (81 posts, 10 BD hiring posts shortlisted: RajTech BD, Ruvati, Próxima, Banbox, THOTIC, Zikonel, IQVIA referral…). 12 BD keywords + 5 remote queries, past 30 days → 72 unique cards, 21 JDs opened. 10 of 12 Sep picks **closed/removed**; only Yupsis still open. New shortlist: ERA-InfoTech, Green Pants Studio, Remotefolio, SME Careers, Crossing Hurdles, Optimizely (repost) |
 
